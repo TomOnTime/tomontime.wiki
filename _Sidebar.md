@@ -1,10 +1,10 @@
 # Popular
 
-  * [Main]
-  * [Videos]
-  * [Future]
+  * [Main](Home.)
+  * [Videos](Videos)
+  * [Future](Future)
 
 # Using "The Cycle" With...
 
-  * [TheCycleAppigoTodo Appigo Todo]
-  * [TheCycleDateBk DateBk]
+  * [Appigo Todo](TheCycleAppigoTodo)
+  * [DateBk Palm](TheCycleDateBk)

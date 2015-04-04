@@ -1,6 +1,6 @@
 # Popular
 
-  * [Main](Home.)
+  * [Main](Home)
   * [Videos](Videos)
   * [Future](Future)
 
